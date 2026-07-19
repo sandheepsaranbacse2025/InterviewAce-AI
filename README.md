@@ -112,14 +112,3 @@ InterviewAce-AI/
 ├── .github/workflows/ci.yml  # CI: pytest + frontend build
 ├── docker-compose.yml
 └── LICENSE
-```
-
-## Screenshots
-
-See [`screenshots/`](screenshots/) — add your own captures of the running
-app there (`dashboard.png`, `coding-practice.png`, `hr-interview.png`,
-`resume-ats.png`) to complete the gallery for recruiters browsing the repo.
-
-## License
-
-MIT — see [LICENSE](LICENSE).
