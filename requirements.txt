@@ -1,0 +1,4 @@
+# Root pointer file — the real backend dependencies live in backend/requirements.txt
+# Install with:
+#   cd backend && pip install -r requirements.txt --break-system-packages
+-r backend/requirements.txt

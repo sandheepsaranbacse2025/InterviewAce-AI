@@ -1,0 +1,14 @@
+{
+  "name": "interviewace-ai",
+  "private": true,
+  "version": "1.0.0",
+  "description": "InterviewAce AI — Your Personal AI Interview Preparation Platform",
+  "scripts": {
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "cd backend && uvicorn app.main:app --reload --port 8000",
+    "build:frontend": "npm --prefix frontend run build",
+    "test:backend": "cd backend && python -m pytest tests/ -q",
+    "docker:up": "docker compose up --build"
+  },
+  "license": "MIT"
+}
